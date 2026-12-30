@@ -8,7 +8,7 @@ ForeShadow keeps the last 10 minutes of the screen as hardware-encoded video and
 C++20, FFmpeg (NVENC), PipeWire, libportal. It targets the owner's machine first (GNOME Wayland, AMD iGPU driving
 the display, NVIDIA dGPU encoding). Windows is the eventual main target.
 
-**Status: designed, not built.** `CMakeLists.txt` and `src/main.cpp` are empty. Update this line as plan tasks land.
+**Status: designed, not built.** `CMakeLists.txt` and `src/main.cpp` are empty. Update this line and the README's progress table as plan tasks land.
 
 ## Read before working
 
