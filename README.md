@@ -108,4 +108,4 @@ Sound, a graphical interface, clip editing, multiple monitors, and AMD or Intel 
 
 ## License
 
-No license has been chosen yet.
+[MIT](LICENSE)
